@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XO Arena</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="logo"><span>✦</span> XO <b>ARENA</b></div>
+      <div class="top-actions"><span class="round-label">ROUND <strong id="roundNumber">01</strong></span><button class="sound-button" id="soundToggle" aria-label="Toggle sound" aria-pressed="true">⌁</button></div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="intro"><p class="kicker">WELCOME TO THE ARENA</p><h1>Make your<br /><span>move.</span></h1><p class="description">Pick your opponent and<br />play it your way.</p></div>
+
+        <section class="panel">
+          <div class="panel-heading"><span>01</span><h2>Choose a mode</h2></div>
+          <div class="mode-options" aria-label="Game mode">
+            <button class="mode active" data-mode="bot"><span class="option-icon">◉</span><span><strong>Solo match</strong><small>Play against the bot</small></span><i>✓</i></button>
+            <button class="mode" data-mode="player"><span class="option-icon people">♟♟</span><span><strong>Local match</strong><small>Play with a friend</small></span><i>✓</i></button>
+          </div>
+        </section>
+
+        <section class="panel" id="difficultySwitch">
+          <div class="panel-heading"><span>02</span><h2>Set the challenge</h2></div>
+          <div class="difficulty-options" aria-label="Bot difficulty">
+            <button class="difficulty active" data-difficulty="easy"><span class="difficulty-icon easy-icon">☘</span><span><strong>Easy</strong><small>Just for fun</small></span><i>✓</i></button>
+            <button class="difficulty" data-difficulty="hard"><span class="difficulty-icon hard-icon">♞</span><span><strong>Hard</strong><small>It thinks ahead</small></span><i>✓</i></button>
+            <button class="difficulty" data-difficulty="impossible"><span class="difficulty-icon impossible-icon">∞</span><span><strong>Impossible</strong><small>Can you beat it?</small></span><i>✓</i></button>
+          </div>
+        </section>
+      </aside>
+
+      <section class="game-card">
+        <div class="scoreboard" aria-label="Scoreboard">
+          <div class="score-card active" id="xScoreCard"><div class="avatar player-avatar">♙</div><div><span class="player-name">YOU</span><strong id="xScore">0</strong></div><span class="mark x">×</span></div>
+          <div class="versus">VS</div>
+          <div class="score-card" id="oScoreCard"><div class="avatar bot-avatar">✦</div><div><span class="player-name" id="oName">BOT</span><strong id="oScore">0</strong></div><span class="mark o">○</span></div>
+        </div>
+        <div class="game-heading"><div><span class="live-dot"></span><span id="matchLabel">YOUR TURN</span></div><span class="best-of">FIRST TO 3</span></div>
+        <div class="status" id="status" role="status">Your turn — place an X</div>
+        <div class="board" id="board" role="grid" aria-label="Tic-tac-toe board">
+          <button class="cell" data-index="0" role="gridcell" aria-label="Top left"></button><button class="cell" data-index="1" role="gridcell" aria-label="Top center"></button><button class="cell" data-index="2" role="gridcell" aria-label="Top right"></button>
+          <button class="cell" data-index="3" role="gridcell" aria-label="Middle left"></button><button class="cell" data-index="4" role="gridcell" aria-label="Center"></button><button class="cell" data-index="5" role="gridcell" aria-label="Middle right"></button>
+          <button class="cell" data-index="6" role="gridcell" aria-label="Bottom left"></button><button class="cell" data-index="7" role="gridcell" aria-label="Bottom center"></button><button class="cell" data-index="8" role="gridcell" aria-label="Bottom right"></button>
+        </div>
+        <div class="actions"><button class="secondary" id="resetRound">↻ <span>Reset round</span></button><button class="primary" id="newGame">New game <span>↗</span></button></div>
+      </section>
+    </div>
+    <footer><span>XO ARENA</span><span>•</span><span>PLAY FAIR. HAVE FUN.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
