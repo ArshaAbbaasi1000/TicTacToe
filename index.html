@@ -22,7 +22,6 @@
           <div class="mode-options" aria-label="Game mode">
             <button class="mode active" data-mode="bot"><span class="option-icon">◉</span><span><strong>Solo match</strong><small>Play against the bot</small></span><i>✓</i></button>
             <button class="mode" data-mode="player"><span class="option-icon people">♟♟</span><span><strong>Local match</strong><small>Play with a friend</small></span><i>✓</i></button>
-            <button class="mode" data-mode="online"><span class="option-icon online-icon">↗</span><span><strong>Online match</strong><small>Find a random player</small></span><i>✓</i></button>
           </div>
         </section>
 
@@ -43,7 +42,6 @@
           <div class="score-card" id="oScoreCard"><div class="avatar bot-avatar">✦</div><div><span class="player-name" id="oName">BOT</span><strong id="oScore">0</strong></div><span class="mark o">○</span></div>
         </div>
         <div class="game-heading"><div><span class="live-dot"></span><span id="matchLabel">YOUR TURN</span></div><span class="best-of">FIRST TO 3</span></div>
-        <div class="online-status hidden" id="onlineStatus" role="status">Finding an opponent… <span class="loader"></span></div>
         <div class="status" id="status" role="status">Your turn — place an X</div>
         <div class="board" id="board" role="grid" aria-label="Tic-tac-toe board">
           <button class="cell" data-index="0" role="gridcell" aria-label="Top left"></button><button class="cell" data-index="1" role="gridcell" aria-label="Top center"></button><button class="cell" data-index="2" role="gridcell" aria-label="Top right"></button>
@@ -55,7 +53,6 @@
     </div>
     <footer><span>XO ARENA</span><span>•</span><span>PLAY FAIR. HAVE FUN.</span></footer>
   </main>
-  <script src="/socket.io/socket.io.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
