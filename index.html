@@ -31,6 +31,7 @@
             <button class="difficulty active" data-difficulty="easy"><span class="difficulty-icon easy-icon">☘</span><span><strong>Easy</strong><small>Just for fun</small></span><i>✓</i></button>
             <button class="difficulty" data-difficulty="hard"><span class="difficulty-icon hard-icon">♞</span><span><strong>Hard</strong><small>It thinks ahead</small></span><i>✓</i></button>
             <button class="difficulty" data-difficulty="impossible"><span class="difficulty-icon impossible-icon">∞</span><span><strong>Impossible</strong><small>Can you beat it?</small></span><i>✓</i></button>
+            <button class="difficulty clown-difficulty" data-difficulty="clown"><span class="difficulty-icon clown-icon">🤡</span><span><strong>Clown</strong><small>Don’t trust the bot</small></span><i>✓</i></button>
           </div>
         </section>
       </aside>
@@ -41,6 +42,7 @@
           <div class="versus">VS</div>
           <div class="score-card" id="oScoreCard"><div class="avatar bot-avatar">✦</div><div><span class="player-name" id="oName">BOT</span><strong id="oScore">0</strong></div><span class="mark o">○</span></div>
         </div>
+        <div class="series-score hidden" id="seriesScore" aria-live="polite"><span class="series-label">MATCH SERIES</span><strong><b id="seriesX">0</b><em>—</em><b id="seriesO">0</b></strong><small>first to 3 wins</small></div>
         <div class="game-heading"><div><span class="live-dot"></span><span id="matchLabel">YOUR TURN</span></div><span class="best-of">FIRST TO 3</span></div>
         <div class="status" id="status" role="status">Your turn — place an X</div>
         <div class="board" id="board" role="grid" aria-label="Tic-tac-toe board">
